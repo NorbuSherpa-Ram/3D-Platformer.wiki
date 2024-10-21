@@ -43,7 +43,7 @@ Camera shake was added to enhance feedback for certain actions, such as dashing 
 Implementation: A custom script was used to apply camera shake dynamically based on specific game events.
 Benefit: Improves the tactile feel of movement and interaction, adding weight to the player’s actions.
 
-## 3. Distortion for Feedback
+## 3. Postprocessing and Particles for Feedback
 Distortion effects were implemented to provide visual feedback during special actions like dashing or wall-running. This creates a dynamic, stylized visual effect that emphasizes speed and motion.
 Implementation: Post-processing effects in Unity were used to apply distortion during fast-paced actions.
 Benefit: Enhances player feedback, making the game more visually engaging and helping the player feel the impact of their actions.
