@@ -161,14 +161,15 @@ private void OnTriggerEnter(Collider other)
     private void Start()
     {
         currencyManager = FindFirstObjectByType<CurrencyManager>();
-
+        
+    //SUBSCRIBE EVENT 
         if (currencyManager != null)
             currencyManager.OnCoinUpdate += CurrencyManager_OnCoinUpdate;
 
         UpdateCoinText();
     }
 
-   //SUBSCRIBE EVENT 
+   //EVENT ACTION 
    private void CurrencyManager_OnCoinUpdate(object sender, EventArgs e)
    {
        UpdateCoinText();
