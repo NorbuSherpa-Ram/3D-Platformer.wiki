@@ -48,7 +48,7 @@ Description: Distortion effects were implemented to provide visual feedback duri
 Implementation: Post-processing effects in Unity were used to apply distortion during fast-paced actions.
 Benefit: Enhances player feedback, making the game more visually engaging and helping the player feel the impact of their actions.
 
-## 4. State Machine
+## 4. Hierarchical State
 Description: The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine. This modular approach allowed for clean transitions between different states and made it easier to scale and maintain the code.
 Benefit: Ensures smooth transitions between player actions and improves code organization and maintainability.
 
