@@ -1,4 +1,4 @@
-- [Getting Started](Getting-Started)
+- [GettingStarted](Getting-Started)
 - [Assed Used](Asset-Used)
 - [Challenge](Challenge)
 - [Issue](Issue)
