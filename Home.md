@@ -1,7 +1,7 @@
 # 3D platformer 
 
 ## Introduction 
-This document outlines the development of a 3D platformer game prototype. In this game, the player controls a character with movement mapped to the WASD keys, offering a smooth, fluid platforming experience. The prototype incorporates advanced movement mechanics such as dashing with the F key, sliding with the C key, and wall-running and wall-jumping to overcome obstacles and reach new heights
+This document outlines the technical implementation and features used in the development of a 3D platformer game prototype. The game involves the player collecting coins, navigating platforms, and using advanced movement abilities such as dashing, sliding, wall-running, and wall-jumping. This project leverages several key features of Unity to ensure optimized performance, user feedback, and modular system design.
 
 #  Gameplay Mechanics
 
