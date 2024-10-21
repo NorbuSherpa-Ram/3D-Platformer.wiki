@@ -1,1 +1,1 @@
-[Go to the main page](Getting-Started)
+[Getting Started](Getting-Started)
