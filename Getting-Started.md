@@ -1,3 +1,10 @@
+## Set Up
+
+### Unity Version : Unity 6 LTS 
+### Packages :
+* Cinemachine 
+* DoTween
+
 ## Introduction 
 This document outlines the technical implementation and features used in the development of a 3D platformer game prototype. The game involves the player collecting coins, navigating platforms, and using advanced movement abilities such as dashing, sliding, wall-running, and wall-jumping. This project leverages several key features of Unity to ensure optimized performance, user feedback, and modular system design.
 
