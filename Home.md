@@ -38,6 +38,8 @@ Distortion effects were implemented to provide visual feedback during special ac
 ## 4. Hierarchical State Machine
 The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine.
 
+### Base State 
+
 ```using UnityEngine;
 
 public abstract class PlayerState
@@ -88,6 +90,39 @@ public abstract class PlayerState
     public virtual void AnimationFinishTrigger()
     {
         triggerCall = true;
+    }
+}
+```
+### State Machine 
+```
+using System;
+
+public class PlayerStateMachine
+{
+    public PlayerState currentState { get; private set; }
+
+    //Initilized First Sttate 
+    public void Initilization(PlayerState _newState)
+    {
+        currentState = _newState;
+        currentState.Enter();
+    }
+    //Update CurrentState
+    public void ExecuteState()
+    {
+        currentState.Update();
+    }
+    // Exit Current State //Change  CurrentState // Enter  New State 
+    public void ChangeState(PlayerState _newState)
+    {
+        currentState.Exit();
+        currentState = _newState;
+        currentState.Enter();
+    }
+
+    internal void ChangeState(object slideState)
+    {
+        throw new NotImplementedException();
     }
 }
 ```
