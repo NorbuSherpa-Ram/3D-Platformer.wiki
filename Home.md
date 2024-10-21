@@ -15,7 +15,7 @@ Basic Controls: The player can move using the WASD keys.
 * Jumping: The player can jump using the Spacebar key. Jumping can be combined with other mechanics, like wall-running and wall-jumping.
 * Dashing: Pressing F allows the player to dash forward. The dash can be used to quickly avoid obstacles or reach distant platforms.
 * Sliding: Pressing C triggers a slide action. The player can slide under obstacles or while moving downhill for extra speed.
-* Wall-Running: The player can wall-run by jumping onto a wall. Wall-running does not require holding additional keys; the player simply touches the wall while in mid-air to initiate the run.
+* Wall-Running: The player can wall-run by jumping onto a wall and holding the forward input (W key). The wall-run is initiated when the player touches the wall mid-air and continues as long as the forward key is pressed and the player has momentum and not grounded.
 * Wall-Jumping: After wall-running, the player can jump off the wall to reach higher platforms or avoid falling.
 
 ## Objective: Collect Coins
