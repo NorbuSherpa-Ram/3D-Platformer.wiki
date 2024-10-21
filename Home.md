@@ -124,7 +124,7 @@ public class PlayerStateMachine
     }
 }
 ```
-### CREATIGN STATE AND INITIALIZATING IT 
+### Creating State and Initialization It  
 ```
 //STATE VARIABLE 
  public PlayerIdleState idleState { get; private set; }
