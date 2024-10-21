@@ -1,4 +1,3 @@
-- [Set Up](Set-Up)
 - [Getting Started](Getting-Started)
 - [Assed Used](Asset-Used)
 - [Challenge](Challenge)
