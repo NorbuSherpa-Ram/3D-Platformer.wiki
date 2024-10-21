@@ -141,7 +141,7 @@ A Unity event-driven system was used for managing UI interactions, such as updat
 
 ### Coin Collect Event trigger
 
-```    private void OnTriggerEnter(Collider other)
+```private void OnTriggerEnter(Collider other)
     {
         //PASS COIN VALUE AS EVENT ARGS IF DIFFRENT COIN HAVE DIFFRENT VALUE 
         OnAnyCoinCollect?.Invoke(this, EventArgs.Empty);
@@ -162,7 +162,7 @@ A Unity event-driven system was used for managing UI interactions, such as updat
         UpdateCoinText();
     }
 
-   //Subscribe Event 
+   //SUBSCRIBE EVENT 
    private void CurrencyManager_OnCoinUpdate(object sender, EventArgs e)
    {
        UpdateCoinText();
