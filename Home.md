@@ -35,23 +35,23 @@ Basic Movement:
 # Tools and Techniques Used
 
 ## 1. Occlusion Culling
-Description: Occlusion culling was implemented to optimize rendering performance. By ensuring that objects not visible to the camera (e.g., behind walls) are not rendered, the game maintains a smooth frame rate even in complex scenes.
+Occlusion culling was implemented to optimize rendering performance. By ensuring that objects not visible to the camera (e.g., behind walls) are not rendered, the game maintains a smooth frame rate even in complex scenes.
 Benefit: This significantly reduces the rendering load, especially in larger levels with multiple platforms and objects.
 
 ## 2. Camera Shake
-Description: Camera shake was added to enhance feedback for certain actions, such as dashing or landing from a high jump. A subtle shake effect helps immerse the player and makes actions feel more impactful.
+Camera shake was added to enhance feedback for certain actions, such as dashing or landing from a high jump. A subtle shake effect helps immerse the player and makes actions feel more impactful.
 Implementation: A custom script was used to apply camera shake dynamically based on specific game events.
 Benefit: Improves the tactile feel of movement and interaction, adding weight to the player’s actions.
 
 ## 3. Distortion for Feedback
-Description: Distortion effects were implemented to provide visual feedback during special actions like dashing or wall-running. This creates a dynamic, stylized visual effect that emphasizes speed and motion.
+Distortion effects were implemented to provide visual feedback during special actions like dashing or wall-running. This creates a dynamic, stylized visual effect that emphasizes speed and motion.
 Implementation: Post-processing effects in Unity were used to apply distortion during fast-paced actions.
 Benefit: Enhances player feedback, making the game more visually engaging and helping the player feel the impact of their actions.
 
-## 4. Hierarchical State
-Description: The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine. This modular approach allowed for clean transitions between different states and made it easier to scale and maintain the code.
+## 4. Hierarchical State Machine
+The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine. This modular approach allowed for clean transitions between different states and made it easier to scale and maintain the code.
 Benefit: Ensures smooth transitions between player actions and improves code organization and maintainability.
 
 ## 5. Event System for UI
-Description: A Unity event-driven system was used for managing UI interactions, such as updating the coin counter or triggering notifications. By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
+A Unity event-driven system was used for managing UI interactions, such as updating the coin counter or triggering notifications. By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
 Benefit: Streamlines UI updates and ensures the user interface responds efficiently to game state changes without direct dependencies on gameplay scripts.
