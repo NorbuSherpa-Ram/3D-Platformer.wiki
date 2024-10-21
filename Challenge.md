@@ -8,7 +8,7 @@ Iterative Testing: I conducted extensive testing to identify and resolve any abr
 **_Adjustments to Animator Settings:_** 
 I fine-tuned animation blending, transition durations, and parameters within the Animator component to create smoother transitions.
 
-_Debugging Tools:_ 
+**_Debugging Tools:_ **
 I utilized Unity’s Animator window to visualize state transitions and make necessary adjustments based on real-time feedback.
 
 ## 2. Time Management:
@@ -17,5 +17,5 @@ Balancing time between different aspects of the game development process, includ
 **_How I Addressed This Challenge:_**
 Prioritization of Tasks: I prioritized tasks based on their impact on the overall gameplay experience, focusing on critical mechanics and addressing animation issues as they arose.
 
-**_Setting Milestones:_ **
+**_Setting Milestones:_**
 Establishing clear milestones helped me allocate time efficiently and keep track of progress, ensuring I remained focused on delivering a polished prototype within a reasonable timeframe.
