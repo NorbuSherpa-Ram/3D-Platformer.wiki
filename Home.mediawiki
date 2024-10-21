@@ -58,6 +58,7 @@ public abstract class PlayerState
 
     protected bool triggerCall;
 
+    //GET PLAYER // PLAYER STATE MACHINE AND WHAT ANIMATION TO PLAY ON STATE ENTER 
     public PlayerState(PlayerController _player, PlayerStateMachine _playerStateMachine, string _animBoolName)
     {
         this.playerStateMachine = _playerStateMachine;
@@ -87,6 +88,7 @@ public abstract class PlayerState
         player.m_Animator.SetBool(animBoolName, false);
     }
 
+    //TO EXIT STATE THROUGH ANIMATION 
     public virtual void AnimationFinishTrigger()
     {
         triggerCall = true;
@@ -94,6 +96,7 @@ public abstract class PlayerState
 }
 ```
 ### State Machine 
+
 ```
 using System;
 
@@ -171,14 +174,9 @@ A Unity event-driven system was used for managing UI interactions, such as updat
 
 ## 1. Mixamo (Animations)
  Used Mixamo to implement character animations such as running, jumping, dashing, sliding, and other movement-related actions.
-Benefit: Streamlined the animation process by utilizing high-quality pre-made animations, allowing for faster prototyping and iteration.
 
 ## 2. DoTween (Animation and Delay Call)
-Description: DoTween was used for smooth animation transitions and to handle delays in various game actions.
-Animation: Simplified the handling of camera movements, UI animations, and in-game object animations.
-DelayCall: Used to execute actions after a delay, such as initiating cooldowns after dashes or timed events.
-Benefit: Optimized animation management, making it easy to script dynamic movement, camera effects, and time-based events.
+ DoTween was used for smooth animation transitions and to handle delays in various game actions.
 
 ## 3. MoreMountains Feel (Feedback)
 Description: Integrated MoreMountains Feel to handle various types of player feedback, including camera shake, vibrations, and other effects triggered by in-game actions like jumping or collecting coins.
-Benefit: Enhanced the game’s responsiveness and feedback loop, providing players with a more immersive experience through subtle visual and tactile cues.
