@@ -130,6 +130,43 @@ public class PlayerStateMachine
 ## 5. Observer pattern for UI ( Evets, Delegate , EventArgs for UI ) 
 A Unity event-driven system was used for managing UI interactions, such as updating the coin counter . By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
 
+### Coin Collect Event trigger
+
+```    private void OnTriggerEnter(Collider other)
+    {
+        //PASS COIN VALUE AS EVENT ARGS IF DIFFRENT COIN HAVE DIFFRENT VALUE 
+        OnAnyCoinCollect?.Invoke(this, EventArgs.Empty);
+        PlayClip();
+        Destroy(this.gameObject);
+    }
+```
+
+### Event Subscribe by Coin UI
+```
+    private void Start()
+    {
+        currencyManager = FindFirstObjectByType<CurrencyManager>();
+
+        if (currencyManager != null)
+            currencyManager.OnCoinUpdate += CurrencyManager_OnCoinUpdate;
+
+        UpdateCoinText();
+    }
+
+   //Subscribe Event 
+   private void CurrencyManager_OnCoinUpdate(object sender, EventArgs e)
+   {
+       UpdateCoinText();
+   }
+
+   private void UpdateCoinText()
+   {
+      //Update text 
+   }
+```
+
+
+
 # Assets Used
 
 ## 1. Mixamo (Animations)
