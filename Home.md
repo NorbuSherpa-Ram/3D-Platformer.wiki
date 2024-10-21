@@ -40,7 +40,9 @@ The player’s movement and abilities (walking, jumping, dashing, sliding, wall-
 
 ### Base State 
 
-```using UnityEngine;
+```csharp
+
+using UnityEngine;
 
 public abstract class PlayerState
 {
@@ -97,7 +99,7 @@ public abstract class PlayerState
 ```
 ### State Machine 
 
-```
+```csharp
 using System;
 
 public class PlayerStateMachine
@@ -123,7 +125,7 @@ public class PlayerStateMachine
         currentState.Enter();
     }
 }
-```
+```csharp
 ### Creating State and Initialization It  
 ```
 //STATE VARIABLE 
@@ -141,7 +143,8 @@ A Unity event-driven system was used for managing UI interactions, such as updat
 
 ### Coin Collect Event trigger
 
-```private void OnTriggerEnter(Collider other)
+```csharp
+private void OnTriggerEnter(Collider other)
     {
         //PASS COIN VALUE AS EVENT ARGS IF DIFFRENT COIN HAVE DIFFRENT VALUE 
         OnAnyCoinCollect?.Invoke(this, EventArgs.Empty);
@@ -151,7 +154,8 @@ A Unity event-driven system was used for managing UI interactions, such as updat
 ```
 
 ### Event Subscribe by Coin UI
-```
+
+```csharp
     private void Start()
     {
         currencyManager = FindFirstObjectByType<CurrencyManager>();
