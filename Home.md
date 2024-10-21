@@ -122,13 +122,19 @@ public class PlayerStateMachine
         currentState = _newState;
         currentState.Enter();
     }
-
-    internal void ChangeState(object slideState)
-    {
-        throw new NotImplementedException();
-    }
 }
 ```
+### CREATIGN STATE AND INITIALIZATING IT 
+```
+//STATE VARIABLE 
+ public PlayerIdleState idleState { get; private set; }
+ 
+//INITIALIZATION OFSTATE 
+void Awake(){
+      idleState = new PlayerIdleState(this, stateMachine, "Idle");
+}
+```
+
 
 ## 5. Observer pattern for UI ( Evets, Delegate , EventArgs for UI ) 
 A Unity event-driven system was used for managing UI interactions, such as updating the coin counter . By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
@@ -179,4 +185,4 @@ A Unity event-driven system was used for managing UI interactions, such as updat
  DoTween was used for smooth animation transitions and to handle delays in various game actions.
 
 ## 3. MoreMountains Feel (Feedback)
-Description: Integrated MoreMountains Feel to handle various types of player feedback, including camera shake, vibrations, and other effects triggered by in-game actions like jumping or collecting coins.
+ Integrated MoreMountains Feel to handle various types of player feedback, including camera shake, vibrations, and other effects triggered by in-game actions like jumping or collecting coins.
