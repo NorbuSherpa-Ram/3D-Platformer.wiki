@@ -125,9 +125,11 @@ public class PlayerStateMachine
         currentState.Enter();
     }
 }
-```csharp
-### Creating State and Initialization It  
 ```
+
+### Creating State and Initialization It  
+
+```csharp
 //STATE VARIABLE 
  public PlayerIdleState idleState { get; private set; }
  
