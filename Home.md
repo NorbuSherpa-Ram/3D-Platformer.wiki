@@ -47,15 +47,12 @@ Benefit: Improves the tactile feel of movement and interaction, adding weight to
 ## 3. Postprocessing and Particles for Feedback
 Distortion effects were implemented to provide visual feedback during special actions like dashing or wall-running. This creates a dynamic, stylized visual effect that emphasizes speed and motion.
 Implementation: Post-processing effects in Unity were used to apply distortion during fast-paced actions.
-Benefit: Enhances player feedback, making the game more visually engaging and helping the player feel the impact of their actions.
 
 ## 4. Hierarchical State Machine
 The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine. This modular approach allowed for clean transitions between different states and made it easier to scale and maintain the code.
-Benefit: Ensures smooth transitions between player actions and improves code organization and maintainability.
 
-## 5. Event System for UI
-A Unity event-driven system was used for managing UI interactions, such as updating the coin counter or triggering notifications. By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
-Benefit: Streamlines UI updates and ensures the user interface responds efficiently to game state changes without direct dependencies on gameplay scripts.
+## 5. Observer pattern for UI ( Evets, Delegate , EventArgs for UI ) 
+A Unity event-driven system was used for managing UI interactions, such as updating the coin counter . By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
 
 # Assets Used
 
