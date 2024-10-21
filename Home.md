@@ -12,6 +12,7 @@ Basic Controls: The player can move using the WASD keys.
 * S: Move backward
 * D: Move right
 
+* Sprinting: The player can Sprint by pressing left-shift key while while walking.
 * Jumping: The player can jump using the Spacebar key. Jumping can be combined with other mechanics, like wall-running and wall-jumping.
 * Dashing: Pressing F allows the player to dash forward. The dash can be used to quickly avoid obstacles or reach distant platforms.
 * Sliding: Pressing C triggers a slide action. The player can slide under obstacles or while moving downhill for extra speed.
