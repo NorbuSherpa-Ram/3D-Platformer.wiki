@@ -55,3 +55,19 @@ Benefit: Ensures smooth transitions between player actions and improves code org
 ## 5. Event System for UI
 A Unity event-driven system was used for managing UI interactions, such as updating the coin counter or triggering notifications. By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
 Benefit: Streamlines UI updates and ensures the user interface responds efficiently to game state changes without direct dependencies on gameplay scripts.
+
+# Assets Used
+
+## 1. Mixamo (Animations)
+ Used Mixamo to implement character animations such as running, jumping, dashing, sliding, and other movement-related actions.
+Benefit: Streamlined the animation process by utilizing high-quality pre-made animations, allowing for faster prototyping and iteration.
+
+## 2. DoTween (Animation and Delay Call)
+Description: DoTween was used for smooth animation transitions and to handle delays in various game actions.
+Animation: Simplified the handling of camera movements, UI animations, and in-game object animations.
+DelayCall: Used to execute actions after a delay, such as initiating cooldowns after dashes or timed events.
+Benefit: Optimized animation management, making it easy to script dynamic movement, camera effects, and time-based events.
+
+## 3. MoreMountains Feel (Feedback)
+Description: Integrated MoreMountains Feel to handle various types of player feedback, including camera shake, vibrations, and other effects triggered by in-game actions like jumping or collecting coins.
+Benefit: Enhanced the game’s responsiveness and feedback loop, providing players with a more immersive experience through subtle visual and tactile cues.
