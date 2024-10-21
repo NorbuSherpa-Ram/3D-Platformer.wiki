@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Assed Used](Assed Used)
+- [Assed Used](Asset-Used)
 - [Installation](Installation)
 - [Usage Guide](Usage-Guide)
 - [FAQ](FAQ)
