@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Assed Used](Asset-Used)
 - [Challenge](Challenge)
-- [Usage Guide](Usage-Guide)
-- [FAQ](FAQ)
+- [Issue](Issue)
+- [Need TO Implement](Need-To-Implement)
+- [What I Could Do Better](What I Could Do Better)
