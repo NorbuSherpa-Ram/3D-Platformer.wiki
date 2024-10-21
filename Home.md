@@ -23,16 +23,6 @@ Basic Controls: The player can move using the WASD keys.
 Coins: Scattered throughout each level, the player's main goal is to collect as many coins as possible. Coins are placed in strategic locations, encouraging the player to explore the level fully and use their movement abilities.
 Score: Each coin collected contributes to the player’s overall score for the level.
 
-## Controls
-
-Basic Movement:
-* WASD: Move character
-* Spacebar: Jump
-* F: Dash
-* C: Slide
-* Mouse Movement: Control camera direction
-
-
 # Tools and Techniques Used
 
 ## 1. Occlusion Culling
@@ -41,15 +31,66 @@ Benefit: This significantly reduces the rendering load, especially in larger lev
 
 ## 2. Camera Shake
 Camera shake was added to enhance feedback for certain actions, such as dashing or landing from a high jump. A subtle shake effect helps immerse the player and makes actions feel more impactful.
-Implementation: A custom script was used to apply camera shake dynamically based on specific game events.
-Benefit: Improves the tactile feel of movement and interaction, adding weight to the player’s actions.
 
 ## 3. Postprocessing and Particles for Feedback
-Distortion effects were implemented to provide visual feedback during special actions like dashing or wall-running. This creates a dynamic, stylized visual effect that emphasizes speed and motion.
-Implementation: Post-processing effects in Unity were used to apply distortion during fast-paced actions.
+Distortion effects were implemented to provide visual feedback during special actions like dashing or sliding. 
 
 ## 4. Hierarchical State Machine
-The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine. This modular approach allowed for clean transitions between different states and made it easier to scale and maintain the code.
+The player’s movement and abilities (walking, jumping, dashing, sliding, wall-running, wall-jumping) were managed through a state machine.
+
+```using UnityEngine;
+
+public abstract class PlayerState
+{
+    protected PlayerStateMachine playerStateMachine;
+    protected PlayerController player;
+
+    private string animBoolName;
+
+    protected CharacterController characterController;
+
+    protected float xInput;
+    protected float yInput;
+    protected float stateTimer;
+
+
+    protected bool triggerCall;
+
+    public PlayerState(PlayerController _player, PlayerStateMachine _playerStateMachine, string _animBoolName)
+    {
+        this.playerStateMachine = _playerStateMachine;
+        this.player = _player;
+        this.animBoolName = _animBoolName;
+    }
+    public virtual void Enter()
+    {
+        player.m_Animator.SetBool(animBoolName, true);
+        characterController = player.m_CharacterController;
+        triggerCall = false;
+    }
+    public virtual void Update()
+    {
+        if (stateTimer > 0)
+            stateTimer -= Time.deltaTime;
+
+        xInput = Input.GetAxisRaw("Horizontal");
+        yInput = Input.GetAxisRaw("Vertical");
+
+        player.m_Animator.SetFloat("yVelocity", characterController.velocity.y);
+
+
+    }
+    public virtual void Exit()
+    {
+        player.m_Animator.SetBool(animBoolName, false);
+    }
+
+    public virtual void AnimationFinishTrigger()
+    {
+        triggerCall = true;
+    }
+}
+```
 
 ## 5. Observer pattern for UI ( Evets, Delegate , EventArgs for UI ) 
 A Unity event-driven system was used for managing UI interactions, such as updating the coin counter . By using events, the UI system was decoupled from the gameplay logic, making the code more flexible and reusable.
